@@ -1,6 +1,6 @@
 # SDUA reproducibility
 
-Can protein function predictors generalize to unseen ordered architectures made of domain families observed in supervised training? This repository accompanies *Evaluating protein function prediction on unseen domain architectures built from families observed in supervised training* (manuscript v5.3.8.5).
+Can protein function predictors generalize to unseen ordered architectures made of domain families observed in supervised training? This repository accompanies *Evaluating protein function prediction on unseen domain architectures built from families observed in supervised training*.
 
 ## Reproduce the two primary results
 
