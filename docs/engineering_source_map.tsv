@@ -1,0 +1,29 @@
+release_path	research_source_path	role	portability_status
+scripts/cohort/full_scale_prepare.py	project/scripts/full_scale_prepare.py	Swiss-Prot/Pfam full-scale preparation	copied source; project-root and data-path assumptions require configuration
+scripts/cohort/full_scale_goa.py	project/scripts/full_scale_goa.py	GOA label processing	copied source; project-root and data-path assumptions require configuration
+scripts/cohort/full_scale_propagate_go.py	project/scripts/full_scale_propagate_go.py	GO propagation and vocabulary	copied source; project-root and data-path assumptions require configuration
+scripts/cohort/full_scale_split_gate.py	project/scripts/full_scale_split_gate.py	low-identity split gate	copied source; frozen inputs required
+scripts/cohort/core_sdua_design_validation.py	project/scripts/core_sdua_design_validation.py	SDUA cohort design validation	copied source; frozen inputs required
+scripts/cohort/freeze_performance_gate_inputs.py	project/scripts/freeze_performance_gate_inputs.py	freeze model evaluation inputs	copied source; project-root assumptions require configuration
+scripts/cohort/full_scale_attrition_audit.py	project/scripts/full_scale_attrition_audit.py	cohort attrition audit	copied source; frozen inputs required
+scripts/models/run_performance_gate.py	project/scripts/run_performance_gate.py	M0/M1/M2/ESM2-8M fitting and main performance gate	copied source; imports and frozen paths require project layout
+scripts/models/verify_performance_gate.py	project/scripts/verify_performance_gate.py	main run verification	copied source; frozen inputs required
+scripts/models/run_full_esm2_650m_embeddings.py	project/reports/esm2_650m_gpu_preflight/run_full_esm2_650m_embeddings.py	ESM2-650M embedding extraction	copied source; model cache, GPU environment and manifests required
+scripts/models/fit_validate_esm2_650m_probe.py	project/reports/esm2_650m_gpu_preflight/fit_validate_esm2_650m_probe.py	ESM2-650M linear probe	copied source; embeddings and frozen inputs required
+scripts/models/evaluate_esm2_650m_test.py	project/reports/esm2_650m_gpu_preflight/evaluate_esm2_650m_test.py	ESM2-650M linear evaluation	copied source; embeddings and frozen inputs required
+scripts/extensions/v1/evaluate_extension.py	project/reports/expansion_execution_2026-11-20/evaluate_extension.py	DIAMOND/ESM2-150M extension fitting and statistics	copied source; imports original project modules and frozen inputs
+scripts/extensions/v1/runtime_common.py	project/reports/expansion_execution_2026-11-20/runtime_common.py	v1 shared paths, protocol and I/O	copied source; absolute/project-root assumptions require configuration
+scripts/extensions/v1/extract_150m_bounded.py	project/reports/expansion_execution_2026-11-20/extract_150m_bounded.py	ESM2-150M feature extraction	copied source; checkpoint, GPU environment and locked inputs required
+scripts/extensions/v1/run_150m_train_features.sh	project/reports/expansion_execution_2026-11-20/run_150m_train_features.sh	v1 extraction launcher	copied source; local environment and project paths require configuration
+scripts/extensions/v2/common.py	project/reports/prott5_v2_cafa5_2026-11-20/common.py	ProtT5 protocol and I/O	copied source; frozen paths require configuration
+scripts/extensions/v2/extract.py	project/reports/prott5_v2_cafa5_2026-11-20/extract.py	ProtT5 extraction	copied source; checkpoint/tokenizer and GPU environment required
+scripts/extensions/v2/evaluate.py	project/reports/prott5_v2_cafa5_2026-11-20/evaluate.py	ProtT5 fitting and paired analysis	copied source; v1 evaluator dependency and frozen inputs required
+scripts/extensions/mlp/build_input_lock.py	project/reports/esm2_650m_single_mlp_2026-11-22/build_input_lock.py	single-MLP input lock	copied source; research-root imports and manifests required
+scripts/extensions/mlp/fit_validate.py	project/reports/esm2_650m_single_mlp_2026-11-22/fit_validate.py	single-MLP validation and checkpoint selection	copied source; embeddings and GPU/PyTorch environment required
+scripts/extensions/mlp/score_locked_mlp.py	project/reports/pfam39_publication_impact_2026-11-22/score_locked_mlp.py	single-MLP locked test scoring	copied source; selected checkpoint and frozen test inputs required
+scripts/analyses/complete_prespecified_secondary.py	project/scripts/complete_prespecified_secondary.py	prespecified secondary analyses	copied source; frozen project inputs required
+scripts/analyses/run_ecod_replication.py	project/scripts/run_ecod_replication.py	ECOD selected-intersection analyses	copied source; ECOD assignments and frozen project imports required
+scripts/analyses/run_post_outcome_exposure_robustness.py	project/scripts/run_post_outcome_exposure_robustness.py	post-outcome exposure robustness	copied source; frozen project inputs required
+scripts/analyses/analyze_matched_pfam.py	project/reports/post_outcome_ecod_matched_pfam/analyze_matched_pfam.py	matched-Pfam comparison	copied source; selected cohort and predictions required
+scripts/analyses/audit_sdua_sub.py	project/reports/sdua_sub_exposure_audit/audit_sdua_sub.py	SDUA-sub descriptive exposure audit	copied source; audit tables required
+scripts/analyses/execute_locked_sdua_sub_esm2_8m.py	project/reports/sdua_sub_exposure_audit/execute_locked_sdua_sub_esm2_8m.py	locked SDUA-sub exploratory AP comparison	copied source; locked predictions and analysis inputs required
