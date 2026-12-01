@@ -1,0 +1,20 @@
+# Downloaded release assets, generated outputs and local sequence/model artifacts
+reproducibility/low_id_architecture_overlap_units.csv.gz
+figures/rendered/
+reproducibility/frozen_test_bundle.npz
+reproducibility/reproduced/
+*.fasta
+*.fa
+*.gaf
+*.gaf.gz
+*.obo
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.joblib
+.env
+.venv*/
+__pycache__/

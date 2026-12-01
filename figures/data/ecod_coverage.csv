@@ -1,0 +1,7 @@
+split_group,frozen_units,with_valid_h_architecture,valid_architecture_coverage,clean_no_overlap,clean_multidomain,unique_clean_architectures,ecod_missing_or_invalid,overlap_conflict,clean_multidomain_2_6,eligible_architectures_2_6,eligible_architectures_seen_train,eligible_architectures_seen_validation,eligible_architectures_unseen_train_validation,logical_candidates,go_evaluable_candidates,replication_members,unique_logical_architectures,unique_replication_architectures
+train,17839,16482,0.9239307136050228,16252,8726.0,4143.0,1357.0,230.0,,,,,,,,,,
+validation,3123,2819,0.9026577009285944,2767,1508.0,936.0,304.0,52.0,,,,,,,,,,
+core_sdua,406,387,0.9532019704433498,383,353.0,239.0,19.0,4.0,,,,,,,,,,
+seen_reference,466,447,0.9592274678111588,440,390.0,176.0,19.0,7.0,,,,,,,,,,
+core_sdua_replication,406,387,0.9532019704433498,383,,,,,335.0,202.0,51.0,10.0,149.0,229.0,229.0,229.0,143.0,143.0
+seen_reference_replication,466,447,0.9592274678111588,440,,,,,387.0,151.0,90.0,29.0,60.0,309.0,309.0,309.0,90.0,90.0
